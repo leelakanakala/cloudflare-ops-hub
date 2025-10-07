@@ -3,7 +3,7 @@
 > **Unified management platform for Cloudflare Zero Trust tools**  
 > Built with React Router v7 and deployed as a Cloudflare Worker
 
-[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/YOUR_USERNAME/ops-hub-react)
+[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/leelakanakala/cloudflare-ops-hub)
 
 ## 🚀 Features
 
@@ -43,8 +43,8 @@ Fetch and cache Zoom IP ranges for split tunnel configuration:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/ops-hub-react.git
-cd ops-hub-react
+git clone https://github.com/leelakanakala/cloudflare-ops-hub.git
+cd cloudflare-ops-hub
 
 # Install dependencies
 npm install
@@ -215,8 +215,8 @@ MIT License - see LICENSE file for details
 
 ## 📞 Support
 
-- Issues: [GitHub Issues](https://github.com/YOUR_USERNAME/ops-hub-react/issues)
-- Discussions: [GitHub Discussions](https://github.com/YOUR_USERNAME/ops-hub-react/discussions)
+- Issues: [GitHub Issues](https://github.com/leelakanakala/cloudflare-ops-hub/issues)
+- Discussions: [GitHub Discussions](https://github.com/leelakanakala/cloudflare-ops-hub/discussions)
 
 ---
 
