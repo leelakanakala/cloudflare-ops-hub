@@ -1,0 +1,43 @@
+{
+	"name": "ops-hub-react",
+	"account_id": "d2b46b90090c5d9e61032bd23fd3f1c5",
+	"main": "./server.js",
+	"compatibility_date": "2024-11-21",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"site": {
+		"bucket": "./build/client"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "ZOOM_IP_CACHE",
+			"id": "a34122202992471484b277c1f2f87d0e"
+		},
+		{
+			"binding": "THREAT_DATA",
+			"id": "529da1e33da244d5ad452478da9fda8c"
+		}
+	],
+	"r2_buckets": [
+		{
+			"binding": "THREAT_STORAGE",
+			"bucket_name": "ops-hub-threat-indicators"
+		},
+		{
+			"bucket_name": "ops-hub-threat-indicators",
+			"binding": "ops_hub_threat_indicators"
+		}
+	],
+	"vars": {
+		"ZOOM_IP_SOURCE_URL": "https://assets.zoom.us/docs/ipranges/Zoom.txt",
+		"UPDATE_INTERVAL_HOURS": "24",
+		"MAX_RETRIES": "3",
+		"SELECTED_ACCOUNT_ID": "d2b46b90090c5d9e61032bd23fd3f1c5",
+		"THREAT_SOURCES_CONFIG": "[{\"name\":\"Emerging Threats (Small)\",\"url\":\"https://rules.emergingthreats.net/blockrules/compromised-ips.txt\",\"format\":\"plain\",\"weight\":7,\"timeout\":30000,\"user_agent\":\"Dynamic-Threat-Feed/1.0\",\"enabled\":true,\"extract_domains\":false,\"extract_ips\":true}]",
+		"FEED_NAME": "ops-hub-threat-feed",
+		"FEED_DESCRIPTION": "Automated threat intelligence collection",
+		"MAX_INDICATORS_PER_BATCH": "1000",
+		"FEED_UPDATE_INTERVAL_HOURS": "24"
+	}
+}
